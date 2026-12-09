@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MASTERS | Certificación Internacional en NIIF</title>
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <a href="#contacto" class="topbar__link">🎧 Contacto</a>
+      <a href="#aula-virtual" class="topbar__link">↗ Aula Virtual</a>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="brand" aria-label="MASTERS ICAEW Partner in Learning">
+        <img src="images/logo-icaew.png" alt="MASTERS ICAEW Partner in Learning" class="brand__img" />
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegación principal">
+        <ul class="nav-desktop__list">
+          <li><a href="#inicio" class="nav-desktop__link is-active">Inicio</a></li>
+          <li class="has-dropdown">
+            <button type="button" class="nav-desktop__link" aria-expanded="false">Nosotros ▾</button>
+            <ul class="dropdown">
+              <li><a href="#nosotros-historia">Quiénes somos</a></li>
+              <li><a href="#nosotros-icaew">Respaldo ICAEW</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <button type="button" class="nav-desktop__link" aria-expanded="false">Programas ▾</button>
+            <ul class="dropdown">
+              <li class="has-flyout">
+                <a href="#niif-plenas">NIIF Plenas ▸</a>
+                <ul class="flyout">
+                  <li><a href="#diplomado-niif-plenas">Diplomado NIIF Plenas</a></li>
+                  <li><a href="#certificacion-icaew">Certificación ICAEW</a></li>
+                </ul>
+              </li>
+              <li class="has-flyout">
+                <a href="#otros-cursos">Otros cursos ▸</a>
+                <ul class="flyout">
+                  <li><a href="#finanzas-corporativas">Fundamentos de las Finanzas Corporativas</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li><a href="#blog" class="nav-desktop__link">Blog</a></li>
+          <li><a href="#inscribirse" class="nav-desktop__link">✎ Inscribirse</a></li>
+        </ul>
+
+        <form class="search-inline" role="search" aria-label="Buscar programas">
+          <input type="search" aria-label="Buscar en el sitio" />
+          <button type="submit" aria-label="Buscar">🔍</button>
+        </form>
+      </nav>
+
+      <div class="mobile-actions">
+        <button type="button" id="btnToggleMobileSearch" class="icon-btn" aria-label="Abrir buscador">🔍</button>
+        <button type="button" id="btnOpenDrawer" class="icon-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </div>
+
+    <div id="mobileSearchBar" class="mobile-search" hidden>
+      <div class="container">
+        <form class="search-box" role="search">
+          <input type="search" placeholder="Buscar diplomados, cursos..." aria-label="Buscar diplomados o cursos" />
+          <button type="submit">🔍</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <div id="drawerBackdrop" class="drawer-backdrop" hidden></div>
+  <aside id="mobileDrawer" class="drawer" aria-label="Menú móvil" aria-hidden="true">
+    <div class="drawer__top">
+      <button type="button" id="btnCloseDrawer" class="drawer__close" aria-label="Cerrar menú">✕</button>
+    </div>
+
+    <div class="drawer__quick">
+      <a href="#contacto">🎧 Contacto</a>
+      <a href="#aula-virtual">↗ Aula Virtual</a>
+    </div>
+
+    <ul class="drawer__nav">
+      <li><a href="#inicio" class="drawer__link is-active">Inicio</a></li>
+      <li>
+        <button type="button" class="drawer__accordion" aria-expanded="false">
+          <span>Nosotros</span>
+          <span class="drawer__plus">+</span>
+        </button>
+        <ul class="drawer__sub">
+          <li><a href="#nosotros-historia">Quiénes somos</a></li>
+          <li><a href="#nosotros-icaew">Respaldo ICAEW</a></li>
+        </ul>
+      </li>
+      <li>
+        <button type="button" class="drawer__accordion" aria-expanded="false">
+          <span>Programas</span>
+          <span class="drawer__plus">+</span>
+        </button>
+        <ul class="drawer__sub">
+          <li><a href="#niif-plenas">NIIF Plenas</a></li>
+          <li><a href="#otros-cursos">Otros cursos</a></li>
+          <li><a href="#finanzas-corporativas">Fundamentos de las Finanzas Corporativas</a></li>
+        </ul>
+      </li>
+      <li><a href="#blog" class="drawer__link">Blog</a></li>
+      <li><a href="#inscribirse" class="drawer__link">Inscribirse</a></li>
+    </ul>
+  </aside>
+
+  <main id="inicio">
+    <section class="hero-desktop">
+      <div class="container hero-desktop__grid">
+        <div class="hero-desktop__left">
+          <img src="images/texto_title.png" alt="Certificación Internacional en NIIF" class="hero-desktop__title-img" />
+          <img src="images/icaew.png" alt="ICAEW Chartered Accountants" class="hero-desktop__icaew" />
+          <a href="#programas" class="btn btn--navy">⬇️Ver todos los programas</a>
+        </div>
+
+        <div class="hero-desktop__center">
+          <img src="images/foto_mujer.png" alt="Profesional en normas contables NIIF" class="hero-desktop__photo" />
+        </div>
+
+        <div class="hero-desktop__right">
+          <a href="#niif-plenas" class="diplomado-badge">
+            <img src="images/plenas.png" alt="Diplomado NIIF Plenas" />
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero-mobile">
+      <div class="hero-mobile__banner">
+        <img src="images/home_mobil.jpg" alt="Certificación Internacional en NIIF" />
+      </div>
+      <div class="container hero-mobile__content">
+        <img src="images/texto_title.png" alt="Certificación Internacional en NIIF" class="hero-mobile__title" />
+        <img src="images/icaew.png" alt="ICAEW Chartered Accountants" class="hero-mobile__icaew" />
+        <a href="#programas" class="btn btn--navy">✚ Ver todos los programas</a>
+      </div>
+    </section>
+
+    <section id="programas" class="section section--white">
+      <div class="container">
+        <div class="intro-block">
+          <h1 class="section-title">CURSOS Y DIPLOMADOS EN NORMAS NIIF</h1>
+          <p class="intro-block__text">
+            <strong>cursocniff</strong> te prepara en Normas Internacionales de Información Financiera
+            y <strong>garantiza la aprobación</strong> de tu examen de ICAEW. En Masters nos dedicamos exclusivamente a las NIIF y sólo
+            servimos a la comunidad contable que, a diferencia de otras instituciones que se dedican a múltiples temas,
+            nosotros sólo vivimos y respiramos por las NIIF.
+          </p>
+          <a href="#niif-plenas" class="btn btn--green">Saber más</a>
+        </div>
+
+        <hr class="section-divider" />
+
+        <div class="two-cols">
+          <article id="niif-plenas" class="col-card">
+            <h2 class="col-card__title">NIIF Plenas</h2>
+            <p class="col-card__desc">
+              Diplomado NIIF Plenas: 10 semanas con <strong>Garantía</strong> de que aprobarás tu examen
+              de <strong>Certificación Internacional de ICAEW</strong>.
+            </p>
+            <a href="#inscribirse" class="btn btn--green">Ver diplomados NIIF Plenas</a>
+          </article>
+
+          <article id="otros-cursos" class="col-card">
+            <h2 class="col-card__title">Más Cursos</h2>
+            <p class="col-card__desc">
+              Cursos para <strong>complementar</strong> tus NIIF profundiza en varios temas con
+              <strong>entrenamientos y tutoriales cortos de 4 a 12 horas</strong>.
+            </p>
+            <a href="#inscribirse" class="btn btn--green">Ver más cursos</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--metrics">
+      <div class="container metrics-grid">
+        <div class="video-box">
+          <div class="video-box__frame">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/rfscVS0vtbw"
+              title="Video informativo"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-item">
+            <div class="stat-item__circle" aria-hidden="true">🎓</div>
+            <div class="stat-item__number">6254</div>
+            <div class="stat-item__label">Profesionales<br />capacitados</div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-item__circle" aria-hidden="true">📍</div>
+            <div class="stat-item__number">19</div>
+            <div class="stat-item__label">Países en donde<br />estamos</div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-item__circle" aria-hidden="true">👥</div>
+            <div class="stat-item__number">246</div>
+            <div class="stat-item__label">Estudiantes<br />activos</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="inscribirse" class="cta-band">
+      <div class="container cta-band__grid">
+        <div class="cta-band__col">
+          <form class="search-box search-box--lg" role="search">
+            <input type="search" placeholder="Buscar diplomados, cursos..." aria-label="Buscar diplomados o cursos" />
+            <button type="submit" aria-label="Buscar">🔍</button>
+          </form>
+          <h2 class="cta-band__heading">¿Buscando un programa específico?</h2>
+          <p class="cta-band__text">
+            Tenemos <strong>diplomados y cursos en Normas Internacionales de Información Financiera</strong>.
+            <strong>¡Busca el tuyo!</strong>
+          </p>
+        </div>
+
+        <div class="cta-band__col">
+          <h2 class="cta-band__heading">¿Estás listo(a) para inscribirte?</h2>
+          <p class="cta-band__text">
+            Si ya sabes cuál de nuestros programas te interesa, no esperes más. Inscríbete y
+            nuestros <strong>asesores comerciales</strong> se comunicarán muy pronto.
+          </p>
+          <a href="#contacto" class="btn btn--green btn--block">¡Inscríbete!</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__main">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo-row">
+            <img src="images/logo.png" alt="MASTERS ICAEW Partner in Learning" class="footer__mark" />
+          </div>
+          <p class="footer__about">
+            Somos <strong>Partner in Learning de ICAEW</strong> (The Institute of Chartered Accountants in
+            England and Wales). Diseñamos programas de formación personalizados para empresas de acuerdo a las
+            necesidades específicas, con una metodología práctica, basados en casos reales de su empresa.
+            www.cursosniif.com
+          </p>
+        </div>
+
+        <div id="contacto" class="footer__col">
+          <h3 class="footer__title">CONTACTO EN BOLIVIA</h3>
+          <p class="footer__item">Calle 30a # 12-24 Edificio MMSA Piso 5</p>
+          <p class="footer__item">Potosí - Bolivia</p>
+          <p class="footer__item">+591 77 6672608</p>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__title">CONTACTO EN PERÚ</h3>
+          <p class="footer__item">Av. Aviación 2401 Oficina 402 San Borja</p>
+          <p class="footer__item">Lima - Perú</p>
+          <p class="footer__item">+51 981 074 935</p>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__title">ENLACES DE INTERÉS</h3>
+          <ul class="footer__links">
+            <li><a href="#aula-virtual">Aula Virtual cursoniif</a></li>
+            <li><a href="#app-niif">App para aprender NIIF</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__legal">
+      <div class="container footer__legal-inner">
+        <nav class="legal-nav" aria-label="Enlaces legales">
+          <a href="#inicio" class="is-accent">Inicio</a>
+          <a href="#contacto">Contacto</a>
+          <a href="#privacidad">Política de privacidad</a>
+          <a href="#mapa-sitio">Mapa del sitio</a>
+          <a href="#etiquetas">Etiquetas</a>
+          <a href="#faq">Preguntas Frecuentes</a>
+        </nav>
+        <p class="footer__copy">© 2026 cursoniif</p>
+      </div>
+    </div>
+
+    <div class="footer__pattern">
+      <button type="button" id="btnScrollTop" class="scroll-top" aria-label="Volver arriba">▲</button>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
